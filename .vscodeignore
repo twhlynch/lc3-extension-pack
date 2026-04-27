@@ -1,0 +1,8 @@
+# ignore everything
+**
+
+# extension content
+!package.json
+!README.md
+!LICENSE
+!icon.png

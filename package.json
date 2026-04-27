@@ -1,0 +1,17 @@
+{
+	"name": "lc3-extension-pack",
+	"displayName": "LC-3 Extension Pack",
+	"description": "Extension pack for LC-3 Assembly",
+	"version": "0.1.0",
+	"repository": "https://github.com/twhlynch/lc3-extension-pack",
+	"publisher": "twhlynch",
+	"icon": "icon.png",
+	"engines": {
+		"vscode": "^1.116.0"
+	},
+	"extensionPack": [
+		"twhlynch.lc3-elk-diagnostics",
+		"twhlynch.lc3-assembly-syntax",
+		"twhlynch.lc3-assembly-snippets"
+	]
+}
